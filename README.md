@@ -4,8 +4,6 @@
 
 hihi! i made this myself so pls dont take! even tho its not that good ehe
 
-# currently trying to make a new read me due to the dandy's world drama ^^
-
 # more info
 ~ im in quite a few fandoms, mainly dandys world!
 
